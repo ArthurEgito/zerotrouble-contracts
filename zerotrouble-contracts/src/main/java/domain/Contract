@@ -1,0 +1,15 @@
+public class Contract {
+    private ContractId id;
+    private String title;
+    private Optional<String> description;
+    private ContractStatus status;
+
+    public Contract(String title, Optional<String> description) {
+        Assert.notNull(title, "Título do contrato não poderá ser nulo.")
+
+        this.id = new ContractId();
+        this.title = title;
+        this.description = description;
+        this.status = status;
+    }
+}

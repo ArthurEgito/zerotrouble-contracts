@@ -1,0 +1,6 @@
+public enum ContractStatus {
+    PENDENTE,
+    CONFIRMADO,
+    CONCLUIDO,
+    REJEITADO   
+}

@@ -1,0 +1,11 @@
+import java.util.UUID;
+
+public record ContractId(UUID id){
+    public ContractId{
+        Assert.notNull(id, "O id do contrato não poderá ser nulo")
+    }
+
+    public ContractId() {
+        this(UUID.randomUUID());
+    }
+}
